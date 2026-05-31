@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>برای تو ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffc2dd,
+        #ffe7f2
+    );
+
+    font-family:'Vazirmatn',sans-serif;
+}
+
+.card{
+
+    width:90%;
+    max-width:550px;
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.12);
+
+    z-index:2;
+}
+
+.panda{
+    font-size:90px;
+}
+
+.title{
+
+    font-family:'Lalezar',cursive;
+
+    font-size:40px;
+
+    color:#ff4f95;
+
+    margin-top:10px;
+    margin-bottom:20px;
+}
+
+.message{
+
+    font-size:28px;
+
+    line-height:2.2;
+
+    color:#444;
+}
+
+.footer{
+
+    margin-top:25px;
+
+    color:#ff4f95;
+
+    font-size:18px;
+}
+
+.heart{
+
+    position:fixed;
+
+    bottom:-100px;
+
+    animation:float 10s linear infinite;
+
+    opacity:.8;
+}
+
+@keyframes float{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="panda">🐼</div>
+
+    <div class="title">
+        💌 پیام امروز
+    </div>
+
+    <div class="message">
+        هرروز خیلی x دارمت ❤️<br>
+        حتی بیشتر از روز قبل
+    </div>
+
+    <div class="footer">
+        🌷 برای همیشه 🌷
+    </div>
+
+</div>
+
+<script>
+
+for(let i=0;i<60;i++){
+
+    let heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.animationDelay=Math.random()*10+"s";
+
+    heart.style.fontSize=
+    (18+Math.random()*25)+"px";
+
+    document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
